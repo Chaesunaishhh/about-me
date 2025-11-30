@@ -1,6 +1,5 @@
-# about-me
-A small corner of my work, interests, and learning journey—updated as I grow.
 # 💫 About Me:
+A small corner of my work, interests, and learning journey—updated as I grow.<br><br>
 💼 I’m currently working on<br><br>✨ Building a lightweight inventory tool for small online sellers.<br><br>🤝 I’m looking to collaborate on<br><br>🚀 Open-source projects focused on web dashboards and automation.<br><br>🛠️ I’m looking for help with<br><br>🔧 Improving performance in my Node.js backend projects.<br><br>📚 I’m currently learning<br><br>📘 Advanced SQL, stored procedures, and a bit of Rust on the side.<br><br>💬 Ask me about<br><br>💡 Getting started with React, simple APIs, or organizing small dev projects.<br><br>🎉 Fun fact<br><br>😄 I keep a notebook of odd UI ideas, including one inspired by a vending machine.
 
 
